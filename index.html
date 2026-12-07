@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitab Evi- Onlayn Kitab Mağazası</title>
+    <style>
+        body{
+            background-color: rgb(56, 2, 2);
+            color: aliceblue;
+        }
+        .img{
+            background-image: url(img1.webp);
+            background-repeat: no-repeat;
+            float: left;
+            background-size: cover;
+            width: 200px; height: 200px;
+            border: 5px solid rgb(105, 90, 3);
+        }
+        .img2{
+            background-image: url(img2.webp);
+            float: right;
+            background-repeat: no-repeat;
+            width: 200px; height: 200px;
+            background-size: cover;
+            border: 5px solid rgb(105 90 3 );
+        }
+
+    </style>
+</head>
+<body>
+    <div class="body"></div>
+    <h1>KİTAB EVİ-Onlayn Kitab Mağazası</h1>
+    <h2>Mağazamız haqqında</h2>
+    <p>
+        <strong>Kitab Evi</strong> oxuculara dünya ədəbiyyatı,elmi-kütləvi nəşrlər və psixologiya kitablarını təqdim edən onlayn kitab mağazasıdır. <q>Hər kitab yeni bir dünyaya açılan qapıdır.</q>
+    </p>
+    <p>Seçilmiş əsərlərə indi <q>25 Azn</q> əvəzinə <q>18 Azn</q> endirimli qiymətlə sahib ola bilərsiniz.</p>
+    <h2>Günün tövsiyyə olunan kitabları:</h2>
+    <div class="img"></div>
+    <div class="img2"></div> 
+    <div style="clear: both;"></div>
+    <h2>Kitab kateqoriyaları:</h2>
+    <ul>
+        <li>Psixologiya və şəxsi inkişaf</li>
+        <li>Dünya Klassikləri</li>
+        <li>Dedektiv və triller</li>
+        <li>Elm və Mühəndislik</li>
+    </ul>
+    <p>
+        <label for="ad">Adınız:</label>
+        <input type="text" id="ad" placeholder="Adınızı yazın">
+    </p>
+    <p>
+        <label for="soyad">Soyadınız:</label>
+        <input type="text" id="soyad" placeholder="Soyadınızı yazın">
+    </p>
+    <p>
+        <strong>Çatdırılma üsulunu seçin:</strong><br>
+        <input type="radio" name="çatdırılma" id="kuryer" required>
+        <label for="kuryer">Kuryer ilə ünvana çatdırılma</label><br>
+        <input type="radio" id="mağaza" name="çatdırılma">
+        <label for="mağaza">Mağazadan özüm götürəcəm</label><br>
+        <input type="radio" id="poşt" name="çatdırılma">
+        <label for="poşt">Poçtla çatdırılma</label>
+    </p>
+
+    
+
+</body>
+</html>
